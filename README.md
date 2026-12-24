@@ -1,16 +1,21 @@
-## Hi there 👋
+# Morning, I'm AnnoyingSalmon60
 
-<!--
-**AnnoyingSalmon60/AnnoyingSalmon60** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer · Bash
 
-Here are some ideas to get you started:
+> QA engineer | SQL. Writing more Perl. Into puzzles. Conversational Estonian. 🔐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🗣️ Speaks Indonesian
+- 🎯 Interested in web performance and performance
+- 💬 Ask me about side projects
+- 🔭 Currently building my dotfiles
+
+### Toolbox
+
+- C++, Go & Docker, Dart, TypeScript, React & Node.js, OCaml, Scala, Python & pandas
+
+### Off-screen
+
+- Big on gardening
+- Will happily debate editor themes
